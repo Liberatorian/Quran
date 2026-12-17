@@ -1,0 +1,6 @@
+{
+  "name": "Коран Смысл",
+  "description": "Прямое кораническое толкование, многометодный анализ мукаттаат и антропологический Коран: соотнесение смыслов с системами, органами, биологией и судьбой человека.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
